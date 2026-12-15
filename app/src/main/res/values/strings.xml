@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Define Health</string>
+    <string name="tagline_wellness">Physical &amp; Mental Vitality</string>
+    <string name="ai_notice_title">Sample AI Insights Mode</string>
+    <string name="ai_notice_body">AI health tips and product picks are running in local sample mode. Enable Firebase AI Logic to connect live Gemini personalization.</string>
+    <string name="daily_checkin_notif_title">How are you feeling today?</string>
+    <string name="daily_checkin_notif_body">Do you feel energetic today? Take 30 seconds to log your physical and mental check-in.</string>
+    <string name="mpesa_pay_now">Pay Now</string>
+    <string name="mpesa_phone_hint">0712 345 678 or 254712345678</string>
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+</resources>

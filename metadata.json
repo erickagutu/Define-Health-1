@@ -1,0 +1,6 @@
+{
+  "name": "Define Health",
+  "description": "Physical and mental health monitoring app with daily wellness check-ins, AI-powered health tips and product recommendations, M-Pesa checkout, and an admin broadcast dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
